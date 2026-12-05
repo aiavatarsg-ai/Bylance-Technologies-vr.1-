@@ -12,6 +12,7 @@ import ClientsSection from './ClientsSection'
 import ServicesSection from './ServicesSection'
 import ClickSpark from './ClickSpark'
 import BorderGlow from './BorderGlow'
+import JustOneSliceCaseStudy from './JustOneSliceCaseStudy'
 
 
 
@@ -1141,7 +1142,7 @@ function useAtBottom(threshold = 280) {
 
 // ─── App ─────────────────────────────────────────────────────────────────────
 
-export default function App() {
+function HomePage() {
   const atBottom = useAtBottom(300)
 
   return (
@@ -1200,6 +1201,16 @@ export default function App() {
       </div>
     </ClickSpark>
   )
+}
+
+export default function App() {
+  const path = window.location.pathname.replace(/\/+$/, '')
+
+  if (path === '/work/just-one-slice') {
+    return <JustOneSliceCaseStudy />
+  }
+
+  return <HomePage />
 }
 
 

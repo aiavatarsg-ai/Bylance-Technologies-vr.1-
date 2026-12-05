@@ -324,6 +324,58 @@ export default function ClientsSection() {
           </div>
         </div>
 
+        {/* Brand systems case study */}
+        <div
+          className={`mt-6 grid overflow-hidden rounded-3xl border border-white/10 bg-[#0d0d12] shadow-2xl md:grid-cols-[0.82fr_1.18fr] transition-all duration-700 ${
+            inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
+          }`}
+        >
+          <a
+            href="/work/just-one-slice"
+            className="group relative min-h-[280px] overflow-hidden bg-[#FFF4E6]"
+            aria-label="View the Just One Slice brand kit case study"
+          >
+            <img
+              src="/work/just-one-slice/brand-board.png"
+              alt="Just One Slice brand board"
+              className="h-full w-full object-contain p-4 transition-transform duration-700 group-hover:scale-[1.02]"
+            />
+            <span className="absolute left-5 top-5 rounded-full border-2 border-[#1E1A1D] bg-[#8FD6B0] px-3 py-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-[#1E1A1D] shadow-[3px_3px_0_#1E1A1D]">
+              Brand systems
+            </span>
+          </a>
+
+          <div className="flex flex-col justify-center p-6 sm:p-10">
+            <div className="mb-4 flex items-center gap-3">
+              <span className="h-2 w-2 rounded-full bg-[#F25A3C]" />
+              <span className="font-mono text-xs uppercase tracking-[0.18em] text-white/40">Selected work / 2026</span>
+            </div>
+            <h3 style={{ fontFamily: 'Sora, sans-serif' }} className="text-2xl sm:text-3xl font-bold text-white">
+              Just One Slice
+            </h3>
+            <p className="mt-4 max-w-xl text-sm sm:text-base leading-relaxed text-white/55">
+              A complete brand kit for a homemade cheesecake stall: logo system, guidelines, packaging, menu boards,
+              social templates, stationery, and a mascot with one mood per flavour.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-2">
+              {['Brand identity', 'Packaging', 'Print', 'Social'].map((tag) => (
+                <span key={tag} className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-mono text-white/60">
+                  {tag}
+                </span>
+              ))}
+            </div>
+            <a
+              href="/work/just-one-slice"
+              className="mt-7 inline-flex w-fit items-center gap-2 rounded-full border border-[#F25A3C]/40 bg-[#F25A3C]/10 px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#F25A3C] transition-colors hover:bg-[#F25A3C] hover:text-[#1E1A1D]"
+            >
+              View case study
+              <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.2}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
         {/* Technology Ecosystem Strip */}
         <div className={`mt-16 pt-12 border-t border-white/8 transition-all duration-700 delay-300 ${inView ? 'opacity-100' : 'opacity-0'}`}>
           <p className="text-center text-white/40 text-xs font-mono uppercase tracking-[0.2em] mb-8">
